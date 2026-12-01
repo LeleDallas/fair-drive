@@ -753,9 +753,57 @@
       "name": "Superga",
       "km": 20,
       "totalKm": 40,
-      "drivers": [],
+      "drivers": [
+        "Dallas",
+        "Sinto",
+        "Gobbi"
+      ],
       "automatic": false,
       "completed": true
+    },
+    {
+      "id": "169f0ebe-6b60-49a9-977d-0fc647786ca6",
+      "date": "2026-12-01",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [],
+      "automatic": true,
+      "completed": false
+    },
+    {
+      "id": "5fa40009-e117-493c-9a64-b8a93eb0d3ee",
+      "date": "2026-12-04",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [],
+      "automatic": true,
+      "completed": false
+    },
+    {
+      "id": "bfc1864c-71d0-42ad-89f2-3063f25805e1",
+      "date": "2026-12-02",
+      "type": "Partita",
+      "name": "[Bellaria] 🏆 Gambettola",
+      "km": 30,
+      "totalKm": 60,
+      "drivers": [],
+      "automatic": false,
+      "completed": false
+    },
+    {
+      "id": "562dc11f-ede7-41d2-8e3e-d6fba6c26921",
+      "date": "2026-12-06",
+      "type": "Partita",
+      "name": "Verucchio",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [],
+      "automatic": false,
+      "completed": false
     }
   ],
   "injuries": [
@@ -771,6 +819,5 @@
       "from": "2026-11-13",
       "to": "2027-06-30"
     }
-  ],
-  "updatedAt": "2026-11-30T07:50:57.889Z"
+  ]
 }
