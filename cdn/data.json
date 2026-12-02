@@ -793,7 +793,10 @@
       "name": "[Bellaria] 🏆 Gambettola",
       "km": 30,
       "totalKm": 60,
-      "drivers": [],
+      "drivers": [
+        "Sinto",
+        "Mateo"
+      ],
       "automatic": false,
       "completed": false
     },
