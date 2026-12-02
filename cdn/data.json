@@ -773,7 +773,7 @@
         "Sinto"
       ],
       "automatic": true,
-      "completed": false
+      "completed": true
     },
     {
       "id": "5fa40009-e117-493c-9a64-b8a93eb0d3ee",
@@ -825,5 +825,6 @@
       "from": "2026-11-13",
       "to": "2027-06-30"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-02T21:18:49.027Z"
 }
