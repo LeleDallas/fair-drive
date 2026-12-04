@@ -798,7 +798,7 @@
         "Mateo"
       ],
       "automatic": false,
-      "completed": false
+      "completed": true
     },
     {
       "id": "562dc11f-ede7-41d2-8e3e-d6fba6c26921",
@@ -826,5 +826,5 @@
       "to": "2027-06-30"
     }
   ],
-  "updatedAt": "2026-12-02T21:18:49.027Z"
+  "updatedAt": "2026-12-04T00:52:46.041Z"
 }
