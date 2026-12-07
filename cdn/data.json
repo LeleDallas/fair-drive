@@ -4,7 +4,6 @@
     "Lion",
     "Giorna",
     "Mateo",
-    "Niko",
     "Simo",
     "Sinto",
     "Gobbi"
@@ -783,7 +782,9 @@
       "name": "Allenamento",
       "km": 20,
       "totalKm": 40,
-      "drivers": [],
+      "drivers": [
+        "Giorna"
+      ],
       "automatic": true,
       "completed": true
     },
@@ -808,7 +809,11 @@
       "name": "Verucchio",
       "km": 20,
       "totalKm": 40,
-      "drivers": [],
+      "drivers": [
+        "Dallas",
+        "Sinto",
+        "Gobbi"
+      ],
       "automatic": false,
       "completed": true
     }
@@ -826,6 +831,5 @@
       "from": "2026-11-13",
       "to": "2027-06-30"
     }
-  ],
-  "updatedAt": "2026-12-07T07:45:30.636Z"
+  ]
 }
