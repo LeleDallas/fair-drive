@@ -809,7 +809,7 @@
       "totalKm": 40,
       "drivers": [],
       "automatic": false,
-      "completed": false
+      "completed": true
     }
   ],
   "injuries": [
@@ -826,5 +826,5 @@
       "to": "2027-06-30"
     }
   ],
-  "updatedAt": "2026-12-05T07:22:37.733Z"
+  "updatedAt": "2026-12-07T07:45:30.636Z"
 }
