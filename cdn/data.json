@@ -10,7 +10,6 @@
     "Niko",
     "Pietro"
   ],
-  "secondHalfStartDate": "2026-12-01",
   "trips": [
     {
       "id": "eff67257-ddc8-4609-898c-a2b20700b638",
@@ -786,7 +785,8 @@
       "km": 20,
       "totalKm": 40,
       "drivers": [
-        "Giorna"
+        "Giorna",
+        "Niko"
       ],
       "automatic": true,
       "completed": true
@@ -819,6 +819,31 @@
       ],
       "automatic": false,
       "completed": true
+    },
+    {
+      "id": "84a17f74-101e-4eeb-9b7b-edbf780ae43e",
+      "date": "2026-12-09",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [
+        "Gobbi",
+        "Mateo"
+      ],
+      "automatic": true,
+      "completed": true
+    },
+    {
+      "id": "43cb772a-2ea0-490a-bad5-9fbf26062f90",
+      "date": "2026-12-11",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [],
+      "automatic": true,
+      "completed": false
     }
   ],
   "injuries": [
@@ -834,5 +859,6 @@
       "from": "2026-11-13",
       "to": "2027-06-30"
     }
-  ]
+  ],
+  "secondHalfStartDate": "2026-12-01"
 }
