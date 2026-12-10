@@ -102,6 +102,7 @@ export const loadData = async (): Promise<AppData> => {
     players: defaultPlayers,
     trips: [],
     injuries: [],
+    secondHalfStartDate: "",
   };
 
   try {
@@ -139,6 +140,8 @@ export const loadData = async (): Promise<AppData> => {
       players,
       trips,
       injuries,
+      secondHalfStartDate:
+        typeof data.secondHalfStartDate === "string" ? data.secondHalfStartDate : "",
     };
 
     localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
@@ -180,6 +183,8 @@ export const loadData = async (): Promise<AppData> => {
         players,
         trips,
         injuries,
+        secondHalfStartDate:
+          typeof data.secondHalfStartDate === "string" ? data.secondHalfStartDate : "",
       };
     } catch (localError) {
       console.error("Errore nel caricamento locale:", localError);

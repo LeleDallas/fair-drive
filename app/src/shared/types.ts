@@ -25,4 +25,5 @@ export interface AppData {
   players: string[];
   trips: Trip[];
   injuries: Injury[];
+  secondHalfStartDate: string;
 }

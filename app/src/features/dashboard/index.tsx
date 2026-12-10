@@ -7,8 +7,8 @@ interface DashboardPageProps {
   trips: Trip[];
   players: string[];
   injuries: Injury[];
-  totals: Record<string, number>;
-  idealKm: number;
+  secondHalfStartDate: string;
+  setSecondHalfStartDate: (date: string) => void;
   formatDate: (date: string) => string;
   setTrips: Dispatch<SetStateAction<Trip[]>>;
   setActiveTab: Dispatch<SetStateAction<Tab>>;
@@ -20,8 +20,8 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
   trips,
   players,
   injuries,
-  totals,
-  idealKm,
+  secondHalfStartDate,
+  setSecondHalfStartDate,
   formatDate,
   setTrips,
   setActiveTab,
@@ -34,18 +34,15 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
     injuries,
     setTrips,
     setActiveTab,
+    secondHalfStartDate,
   );
-
-  const getPlayerTrips = (player: string): Trip[] =>
-    trips.filter((trip) => trip.drivers.includes(player));
 
   return (
     <Plan
       trips={trips}
       players={players}
-      totals={totals}
-      idealKm={idealKm}
-      getPlayerTrips={getPlayerTrips}
+      secondHalfStartDate={secondHalfStartDate}
+      setSecondHalfStartDate={setSecondHalfStartDate}
       formatDate={formatDate}
       generatePlan={generatePlan}
       clearAssignments={clearAssignments}

@@ -1,6 +1,7 @@
 import type { Dispatch, SetStateAction } from "react";
 import type { Injury, Tab, Trip } from "../../../shared/types";
 import { isPlayerInjuredOnDate } from "../../../shared/injuries";
+import { getChampionshipPart } from "../../../shared/trips";
 
 export const usePlan = (
   trips: Trip[],
@@ -8,6 +9,7 @@ export const usePlan = (
   injuries: Injury[],
   setTrips: Dispatch<SetStateAction<Trip[]>>,
   setActiveTab: Dispatch<SetStateAction<Tab>>,
+  secondHalfStartDate: string,
 ) => {
   const generatePlan = (): void => {
     if (trips.length === 0) {
@@ -30,20 +32,24 @@ export const usePlan = (
       return;
     }
 
-    const km: Record<string, number> = {};
-    const turns: Record<string, number> = {};
+    const km: Record<string, { first: number; second: number }> = {};
+    const turns: Record<string, { first: number; second: number }> = {};
     const assignments: Record<string, string[]> = {};
 
     players.forEach((player) => {
-      km[player] = 0;
-      turns[player] = 0;
+      km[player] = { first: 0, second: 0 };
+      turns[player] = { first: 0, second: 0 };
     });
 
     trips.forEach((trip) => {
       if (trip.completed) {
+        const part = getChampionshipPart(trip.date, secondHalfStartDate);
+
         trip.drivers.forEach((driver) => {
-          km[driver] = (km[driver] || 0) + trip.totalKm;
-          turns[driver] = (turns[driver] || 0) + 1;
+          if (km[driver]) {
+            km[driver][part] += trip.totalKm;
+            turns[driver][part] += 1;
+          }
         });
       }
     });
@@ -56,6 +62,7 @@ export const usePlan = (
     });
 
     sortedPending.forEach((trip) => {
+      const part = getChampionshipPart(trip.date, secondHalfStartDate);
       const availablePlayers: string[] = players.filter(
         (player) => !isPlayerInjuredOnDate(injuries, player, trip.date),
       );
@@ -63,12 +70,12 @@ export const usePlan = (
       const pool: string[] = availablePlayers.length > 0 ? availablePlayers : players;
 
       const candidates: string[] = [...pool].sort((a, b) => {
-        if (km[a] !== km[b]) {
-          return km[a] - km[b];
+        if (km[a][part] !== km[b][part]) {
+          return km[a][part] - km[b][part];
         }
 
-        if (turns[a] !== turns[b]) {
-          return turns[a] - turns[b];
+        if (turns[a][part] !== turns[b][part]) {
+          return turns[a][part] - turns[b][part];
         }
 
         return players.indexOf(a) - players.indexOf(b);
@@ -78,8 +85,8 @@ export const usePlan = (
 
       assignments[trip.id] = [driver];
 
-      km[driver] += trip.totalKm;
-      turns[driver] += 1;
+      km[driver][part] += trip.totalKm;
+      turns[driver][part] += 1;
     });
 
     setTrips((current) =>

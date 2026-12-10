@@ -17,6 +17,8 @@ const App: React.FC = () => {
 
   const [injuries, setInjuries] = useState<Injury[]>([]);
 
+  const [secondHalfStartDate, setSecondHalfStartDate] = useState("");
+
   const [loading, setLoading] = useState(true);
 
   const [activeTab, setActiveTab] = useState<Tab>("piano");
@@ -39,6 +41,7 @@ const App: React.FC = () => {
       setPlayers(data.players);
       setTrips(data.trips);
       setInjuries(data.injuries);
+      setSecondHalfStartDate(data.secondHalfStartDate);
 
       setLoading(false);
     };
@@ -95,6 +98,7 @@ const App: React.FC = () => {
     setPlayers([...defaultPlayers]);
     setTrips([]);
     setInjuries([]);
+    setSecondHalfStartDate("");
     tripsApi.resetTripForm();
   };
 
@@ -162,6 +166,7 @@ const App: React.FC = () => {
         players,
         trips,
         injuries,
+        secondHalfStartDate,
       });
 
       setSaveMessage("✅ Modifiche pubblicate correttamente");
@@ -237,8 +242,8 @@ const App: React.FC = () => {
             trips={sortedTrips}
             players={players}
             injuries={injuries}
-            totals={totals}
-            idealKm={idealKm}
+            secondHalfStartDate={secondHalfStartDate}
+            setSecondHalfStartDate={setSecondHalfStartDate}
             formatDate={formatDate}
             setTrips={setTrips}
             setActiveTab={setActiveTab}
