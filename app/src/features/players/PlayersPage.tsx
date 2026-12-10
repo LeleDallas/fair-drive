@@ -8,6 +8,8 @@ interface PlayersPageProps {
   players: string[];
   setPlayers: Dispatch<SetStateAction<string[]>>;
   setTrips: Dispatch<SetStateAction<Trip[]>>;
+  secondHalfStartDate: string;
+  setSecondHalfStartDate: Dispatch<SetStateAction<string>>;
   injuries: Injury[];
   setInjuries: Dispatch<SetStateAction<Injury[]>>;
   totals: Record<string, number>;
@@ -19,6 +21,8 @@ export const PlayersPage: React.FC<PlayersPageProps> = ({
   players,
   setPlayers,
   setTrips,
+  secondHalfStartDate,
+  setSecondHalfStartDate,
   injuries,
   setInjuries,
   totals,
@@ -59,6 +63,29 @@ export const PlayersPage: React.FC<PlayersPageProps> = ({
             <div className="player-km">{Math.round(totals[player] || 0)} km</div>
           </div>
         ))}
+      </div>
+
+      <div className="section-title small-title">
+        <div>
+          <span className="section-kicker">CAMPIONATO</span>
+
+          <h2>Parti di campionato</h2>
+        </div>
+      </div>
+
+      <div className="phase-settings">
+        <label htmlFor="second-half-start-date">Inizio seconda parte</label>
+        <input
+          id="second-half-start-date"
+          type="date"
+          value={secondHalfStartDate}
+          onChange={(event) => setSecondHalfStartDate(event.target.value)}
+        />
+        <p>
+          La prima parte comprende le trasferte precedenti a questa data; la seconda parte inizia
+          dal giorno selezionato.
+          {!secondHalfStartDate && " Imposta la data per separare i conteggi."}
+        </p>
       </div>
 
       <div className="section-title small-title">

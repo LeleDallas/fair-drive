@@ -98,7 +98,6 @@ interface PlanProps {
   trips: Trip[];
   players: string[];
   secondHalfStartDate: string;
-  setSecondHalfStartDate: (date: string) => void;
   formatDate: (date: string) => string;
   generatePlan: () => void;
   clearAssignments: () => void;
@@ -111,7 +110,6 @@ export const Plan: React.FC<PlanProps> = ({
   trips,
   players,
   secondHalfStartDate,
-  setSecondHalfStartDate,
   formatDate,
   generatePlan,
   clearAssignments,
@@ -206,21 +204,6 @@ export const Plan: React.FC<PlanProps> = ({
             ✨ Genera turni
           </button>
         </div>
-      </div>
-
-      <div className="phase-settings">
-        <label htmlFor="second-half-start-date">Inizio seconda parte</label>
-        <input
-          id="second-half-start-date"
-          type="date"
-          value={secondHalfStartDate}
-          onChange={(event) => setSecondHalfStartDate(event.target.value)}
-        />
-        <p>
-          La prima parte comprende le trasferte precedenti a questa data. I turni vengono
-          bilanciati separatamente nelle due parti.
-          {!secondHalfStartDate && " Imposta la data per separare i conteggi."}
-        </p>
       </div>
 
       <div

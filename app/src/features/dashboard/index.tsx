@@ -8,7 +8,6 @@ interface DashboardPageProps {
   players: string[];
   injuries: Injury[];
   secondHalfStartDate: string;
-  setSecondHalfStartDate: (date: string) => void;
   formatDate: (date: string) => string;
   setTrips: Dispatch<SetStateAction<Trip[]>>;
   setActiveTab: Dispatch<SetStateAction<Tab>>;
@@ -21,7 +20,6 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
   players,
   injuries,
   secondHalfStartDate,
-  setSecondHalfStartDate,
   formatDate,
   setTrips,
   setActiveTab,
@@ -42,7 +40,6 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
       trips={trips}
       players={players}
       secondHalfStartDate={secondHalfStartDate}
-      setSecondHalfStartDate={setSecondHalfStartDate}
       formatDate={formatDate}
       generatePlan={generatePlan}
       clearAssignments={clearAssignments}

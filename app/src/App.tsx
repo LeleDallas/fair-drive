@@ -243,7 +243,6 @@ const App: React.FC = () => {
             players={players}
             injuries={injuries}
             secondHalfStartDate={secondHalfStartDate}
-            setSecondHalfStartDate={setSecondHalfStartDate}
             formatDate={formatDate}
             setTrips={setTrips}
             setActiveTab={setActiveTab}
@@ -276,6 +275,8 @@ const App: React.FC = () => {
             players={players}
             setPlayers={setPlayers}
             setTrips={setTrips}
+            secondHalfStartDate={secondHalfStartDate}
+            setSecondHalfStartDate={setSecondHalfStartDate}
             injuries={injuries}
             setInjuries={setInjuries}
             totals={totals}
