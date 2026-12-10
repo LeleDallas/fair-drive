@@ -2,7 +2,17 @@ import type { AppData, Injury, Trip, TripType } from "./types";
 
 export const STORAGE_KEY = "calcio-turni-v2";
 
-export const defaultPlayers: string[] = ["Dallas", "Lion", "Giorna", "Mateo", "Simo", "Sinto"];
+export const defaultPlayers: string[] = [
+  "Dallas",
+  "Lion",
+  "Giorna",
+  "Mateo",
+  "Simo",
+  "Sinto",
+  "Gobbi",
+  "Niko",
+  "Pietro",
+];
 
 export const createId = (): string => {
   if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
@@ -126,7 +136,7 @@ export const loadData = async (): Promise<AppData> => {
       : [];
 
     const appData: AppData = {
-      players: players.length === 7 ? players : defaultPlayers,
+      players,
       trips,
       injuries,
     };
@@ -167,7 +177,7 @@ export const loadData = async (): Promise<AppData> => {
         : [];
 
       return {
-        players: players.length === 7 ? players : defaultPlayers,
+        players,
         trips,
         injuries,
       };
