@@ -5,7 +5,12 @@ import { useTrips } from "./features/trips/hooks/useTrips";
 import { TripsPage } from "./features/trips/section/TripsPage";
 import { StatCard } from "./shared/components/StatCard";
 import { formatDate } from "./shared/dates";
-import { STORAGE_KEY, defaultPlayers, loadData } from "./shared/storage";
+import {
+  DEFAULT_SECOND_HALF_START_DATE,
+  STORAGE_KEY,
+  defaultPlayers,
+  loadData,
+} from "./shared/storage";
 import { sortTrips } from "./shared/trips";
 import type { Injury, Tab, Trip } from "./shared/types";
 import { adminLogin, isAdmin, logout, saveData } from "./api";
@@ -17,7 +22,9 @@ const App: React.FC = () => {
 
   const [injuries, setInjuries] = useState<Injury[]>([]);
 
-  const [secondHalfStartDate, setSecondHalfStartDate] = useState("");
+  const [secondHalfStartDate, setSecondHalfStartDate] = useState(
+    DEFAULT_SECOND_HALF_START_DATE,
+  );
 
   const [loading, setLoading] = useState(true);
 
@@ -98,7 +105,7 @@ const App: React.FC = () => {
     setPlayers([...defaultPlayers]);
     setTrips([]);
     setInjuries([]);
-    setSecondHalfStartDate("");
+    setSecondHalfStartDate(DEFAULT_SECOND_HALF_START_DATE);
     tripsApi.resetTripForm();
   };
 

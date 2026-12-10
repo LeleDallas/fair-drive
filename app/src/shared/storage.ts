@@ -1,6 +1,7 @@
 import type { AppData, Injury, Trip, TripType } from "./types";
 
 export const STORAGE_KEY = "calcio-turni-v2";
+export const DEFAULT_SECOND_HALF_START_DATE = "2026-12-01";
 
 export const defaultPlayers: string[] = [
   "Dallas",
@@ -102,7 +103,7 @@ export const loadData = async (): Promise<AppData> => {
     players: defaultPlayers,
     trips: [],
     injuries: [],
-    secondHalfStartDate: "",
+    secondHalfStartDate: DEFAULT_SECOND_HALF_START_DATE,
   };
 
   try {
@@ -141,7 +142,9 @@ export const loadData = async (): Promise<AppData> => {
       trips,
       injuries,
       secondHalfStartDate:
-        typeof data.secondHalfStartDate === "string" ? data.secondHalfStartDate : "",
+        typeof data.secondHalfStartDate === "string" && data.secondHalfStartDate
+          ? data.secondHalfStartDate
+          : DEFAULT_SECOND_HALF_START_DATE,
     };
 
     localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
@@ -184,7 +187,9 @@ export const loadData = async (): Promise<AppData> => {
         trips,
         injuries,
         secondHalfStartDate:
-          typeof data.secondHalfStartDate === "string" ? data.secondHalfStartDate : "",
+          typeof data.secondHalfStartDate === "string" && data.secondHalfStartDate
+            ? data.secondHalfStartDate
+            : DEFAULT_SECOND_HALF_START_DATE,
       };
     } catch (localError) {
       console.error("Errore nel caricamento locale:", localError);
