@@ -847,7 +847,7 @@
         "Dallas"
       ],
       "automatic": true,
-      "completed": false
+      "completed": true
     }
   ],
   "injuries": [
@@ -864,5 +864,6 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01"
+  "secondHalfStartDate": "2026-12-01",
+  "updatedAt": "2026-12-12T14:36:30.913Z"
 }
