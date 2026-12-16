@@ -848,6 +848,56 @@
       ],
       "automatic": true,
       "completed": true
+    },
+    {
+      "id": "c17c0bc7-64a7-4872-910b-4a35dc030007",
+      "date": "2026-12-13",
+      "type": "Partita",
+      "name": "Granata",
+      "km": 17,
+      "totalKm": 34,
+      "drivers": [
+        "Gobbi",
+        "Simo"
+      ],
+      "automatic": false,
+      "completed": true
+    },
+    {
+      "id": "b3b3be7b-3b2c-4e0a-858f-720f18b351d8",
+      "date": "2026-12-15",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [
+        "Giorna",
+        "Sinto"
+      ],
+      "automatic": true,
+      "completed": false
+    },
+    {
+      "id": "51a8f4fb-177f-42d7-876b-394a1a165899",
+      "date": "2026-12-16",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [],
+      "automatic": true,
+      "completed": false
+    },
+    {
+      "id": "56b2deee-e468-4c80-b11c-4219bf422c98",
+      "date": "2026-12-18",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [],
+      "automatic": true,
+      "completed": false
     }
   ],
   "injuries": [
@@ -864,6 +914,5 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01",
-  "updatedAt": "2026-12-12T14:36:30.913Z"
+  "secondHalfStartDate": "2026-12-01"
 }
