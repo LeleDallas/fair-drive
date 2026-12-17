@@ -886,7 +886,7 @@
       "totalKm": 40,
       "drivers": [],
       "automatic": true,
-      "completed": false
+      "completed": true
     },
     {
       "id": "56b2deee-e468-4c80-b11c-4219bf422c98",
@@ -914,5 +914,6 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01"
+  "secondHalfStartDate": "2026-12-01",
+  "updatedAt": "2026-12-17T05:35:29.464Z"
 }
