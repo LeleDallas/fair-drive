@@ -895,7 +895,9 @@
       "name": "Allenamento",
       "km": 20,
       "totalKm": 40,
-      "drivers": [],
+      "drivers": [
+        "Dallas"
+      ],
       "automatic": true,
       "completed": false
     }
@@ -914,6 +916,5 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01",
-  "updatedAt": "2026-12-17T05:35:29.464Z"
+  "secondHalfStartDate": "2026-12-01"
 }
