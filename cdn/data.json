@@ -905,6 +905,20 @@
       ],
       "automatic": true,
       "completed": true
+    },
+    {
+      "id": "62ce5238-93c5-4426-b31c-53c1c6ab9cdc",
+      "date": "2026-12-28",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [
+        "Pietro",
+        "Mateo"
+      ],
+      "automatic": true,
+      "completed": false
     }
   ],
   "injuries": [
@@ -921,6 +935,5 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01",
-  "updatedAt": "2026-12-19T04:52:38.725Z"
+  "secondHalfStartDate": "2026-12-01"
 }
