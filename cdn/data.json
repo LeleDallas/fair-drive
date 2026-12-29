@@ -918,7 +918,7 @@
         "Mateo"
       ],
       "automatic": true,
-      "completed": false
+      "completed": true
     }
   ],
   "injuries": [
@@ -935,5 +935,6 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01"
+  "secondHalfStartDate": "2026-12-01",
+  "updatedAt": "2026-12-29T06:53:54.423Z"
 }
