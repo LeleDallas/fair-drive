@@ -942,7 +942,10 @@
       "name": "Allenamento",
       "km": 20,
       "totalKm": 40,
-      "drivers": [],
+      "drivers": [
+        "Niko",
+        "Giorna"
+      ],
       "automatic": true,
       "completed": false
     }
