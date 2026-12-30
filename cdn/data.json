@@ -919,6 +919,32 @@
       ],
       "automatic": true,
       "completed": true
+    },
+    {
+      "id": "efe176c5-fc93-403d-a4bd-8315e218d07a",
+      "date": "2026-12-29",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [
+        "Dallas",
+        "Gobbi",
+        "Mateo"
+      ],
+      "automatic": true,
+      "completed": false
+    },
+    {
+      "id": "b09096a9-aea0-41a6-93f7-970e4d986e0c",
+      "date": "2026-12-30",
+      "type": "Allenamento",
+      "name": "Allenamento",
+      "km": 20,
+      "totalKm": 40,
+      "drivers": [],
+      "automatic": true,
+      "completed": false
     }
   ],
   "injuries": [
@@ -935,6 +961,5 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01",
-  "updatedAt": "2026-12-29T06:53:54.423Z"
+  "secondHalfStartDate": "2026-12-01"
 }
