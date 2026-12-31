@@ -933,7 +933,7 @@
         "Mateo"
       ],
       "automatic": true,
-      "completed": false
+      "completed": true
     },
     {
       "id": "b09096a9-aea0-41a6-93f7-970e4d986e0c",
@@ -947,7 +947,7 @@
         "Giorna"
       ],
       "automatic": true,
-      "completed": false
+      "completed": true
     }
   ],
   "injuries": [
@@ -964,5 +964,6 @@
       "to": "2027-06-30"
     }
   ],
-  "secondHalfStartDate": "2026-12-01"
+  "secondHalfStartDate": "2026-12-01",
+  "updatedAt": "2026-12-31T05:58:13.377Z"
 }
